@@ -22,7 +22,7 @@ This example showcases a mutual-capacitance touch sensor application using the A
 
 - [MPLAB® X IDE v6.25.0](https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-x-ide) or newer
 - [MPLAB® XC8 v3.0.0](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) or newer
-- [MPLAB® Code Configurator v5.6.2](https://www.microchip.com/mplab/mplab-code-configurator) or newer
+- [MPLAB® Code Configurator (MCC) v5.6.2](https://www.microchip.com/mplab/mplab-code-configurator) or newer
 - [Microchip ATtiny Series DFP v3.3.272](https://packs.download.microchip.com/) or newer
 
 
@@ -46,19 +46,19 @@ Once the setup is ready, open the application project in IDE, build the project 
 
 - The project supports bidirectional tuning
 
-### Monitoring Touch Data in MPLAB® Data Visualizer Touch Plugin
+### Monitoring Touch Data in the MPLAB® Data Visualizer Touch Plugin
 
-Prerequisite: MPLAB Data Visualizer and Touch Plugin. Procedure for Installation is available in [Touch Plugin Installation](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-CA1C46EF-6095-4F9B-97AE-537971099B22.html).
+Prerequisite: MPLAB Data Visualizer and Touch Plugin.  For the installation procedure, refer to [Touch Plugin Installation](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-CA1C46EF-6095-4F9B-97AE-537971099B22.html).
 1. 	Configure the COM Port:
      - Select the correct COM port in the __Connection__ tab
      - Update the Baud Rate to __38400__ in COM Settings
      - Start streaming for COM data
 2. 	COM Port on Touch:
      - Select Touch in the __Connection__ tab
-     - For data source, from the drop-down menu, select configured COM port as the source
+     - For data source, from the drop-down menu, select the configured COM port as the source
      - Start streaming on Touch
 
-For a more detailed procedure for Data Visualization, refer to [Visualize Touch Data Using MPLAB® Data Visualizer](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-EE969261-6E3F-4194-B7D0-B796C062E18A.html)
+For a more detailed procedure for Data Visualization, refer to [Visualize Touch Data Using MPLAB® Data Visualizer](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-EE969261-6E3F-4194-B7D0-B796C062E18A.html).
 
 ### Known Issues
 None.
