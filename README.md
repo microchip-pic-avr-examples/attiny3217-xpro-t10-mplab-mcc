@@ -34,13 +34,13 @@ This example showcases a mutual-capacitance touch sensor application using the A
 
 ## Setup
 
-The ATtiny3217 Xplained Pro features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options. In this project, the ATtiny3217 Xplained Pro serves as the circuit interface, connecting the extension header 1 to the extension header 3 of the T10 Xplained Pro board, as illustrated below.
+The ATtiny3217 Xplained Pro features two Xplained Pro Extension Headers, supporting both Self and Mutual-Capacitance Touch Extension Kits, along with two power configuration options. In this project, the ATtiny3217 Xplained Pro serves as the circuit interface, connecting the extension header 1 to the extension header 3 of the T10 Xplained Pro board, as illustrated below.
 
 <br>![tiny3217_t10](images/attiny3217_t10.jpg)<br>
 
 ## Operation
 
-Once the setup is ready, open the application project in IDE, build the project and program the target board. Button/Slider touch events are indicated by LEDs on the T10 XPRO and can also be monitored in the MPLAB® Data Visualizer.
+Once the setup is ready, open the application project in IDE, build the project and program the target board. The Button/Slider touch events are indicated by LEDs on the T10 XPRO and can also be monitored in the MPLAB® Data Visualizer.
 
 ### Other Features
 
@@ -48,7 +48,7 @@ Once the setup is ready, open the application project in IDE, build the project 
 
 ### Monitoring Touch Data in the MPLAB® Data Visualizer Touch Plugin
 
-Prerequisite: MPLAB Data Visualizer and Touch Plugin.  For the installation procedure, refer to [Touch Plugin Installation](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-CA1C46EF-6095-4F9B-97AE-537971099B22.html).
+Pre-requisite: MPLAB Data Visualizer and Touch Plugin.  For the installation procedure, refer to [Touch Plugin Installation](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-CA1C46EF-6095-4F9B-97AE-537971099B22.html).
 1. 	Configure the COM Port:
      - Select the correct COM port in the __Connection__ tab
      - Update the Baud Rate to __38400__ in COM Settings
@@ -65,5 +65,5 @@ None.
 
 ## Summary
 
-This example project showcases how to interface the T10 Mutual-Capacitance extension header with the ATtiny3217 microcontroller. It leverages the Peripheral Touch Controller (PTC) to enable touch sensing and supports Universal Asynchronous Receiver and Transmitter (UART) communication on the ATtiny3217. The application detects touch inputs from the mutual-capacitance buttons and slider on the T10 XPRO board. When a touch is registered, the corresponding LED for each button or slider position lights up. Additional touch parameters can be monitored using the Touch Plugin in MPLAB® Data Visualizer.
+This example project showcases how to interface the T10 Mutual-Capacitance extension header with the ATtiny3217 microcontroller. It leverages the Peripheral Touch Controller (PTC) to enable touch sensing and supports Universal Asynchronous Receiver and Transmitter (UART) communication on the ATtiny3217. The application detects touch inputs from the mutual capacitance buttons and slider on the T10 XPRO board. When a touch is registered, the corresponding LED for each button or slider position lights up. Additional touch parameters can be monitored using the Touch Plug-in in MPLAB® Data Visualizer.
 
